@@ -1,0 +1,1 @@
+After every newly created component (think - write before a `git commit`), you should run `devtools::check()` if this works, then so should Travis CI :)
