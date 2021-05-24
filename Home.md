@@ -1,1 +1,1 @@
-Welcome to the timeternR wiki!
+Welcome to the EpiCompare wiki!
